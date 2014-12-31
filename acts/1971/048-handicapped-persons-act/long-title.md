@@ -1,0 +1,2 @@
+# Long title
+An Act to make provision for the improvement of the care, assistance and education of handicapped persons in Malawi; to establish a Council for the handicapped; to provide for the voluntary registration of handicapped persons; to provide for the registration, direction, control and regulation of associations whose objects include the welfare of the handicapped; and further to provide for matters incidental thereto and connected therewith

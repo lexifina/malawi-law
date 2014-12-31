@@ -1,0 +1,2 @@
+# Long title
+An Act to provide for the registration of persons engaged for profit or reward in the business of the assembly, sale or repair of motor vehicles or internal combustion or other motor vehicle engines or of any electrical or mechanical parts or accessories of such vehicles or engines or engaged in businesses incidental to the maintenance or repair thereof and to provide for the protection of the general public from unfair or unconscionable practices by such persons and for matters related or incidental to any of the purposes aforesaid

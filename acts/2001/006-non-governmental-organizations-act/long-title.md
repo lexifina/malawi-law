@@ -1,0 +1,2 @@
+# Long title
+An Act to provide for the rights and obligations of Non-Governmental Organizations in Malawi, to promote the development and values of a strong independent civil society, to provide for the establishment, functions and powers of the Non-Governmental Organizations Board of Malawi and the right of the public to access information with respect to registered organizations and to provide for matters incidental thereto or connected therewith

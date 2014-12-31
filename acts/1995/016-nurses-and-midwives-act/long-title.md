@@ -1,0 +1,2 @@
+# Long title
+An Act to provide for the establishment of the Nurses and Midwives Council of Malawi, the registration and disciplining of nurses and nursing technicians, the licensing of private practice, the regulation of education and training of nurses and nursing technicians and generally for the control and regulation of the nursing profession and practice in Malawi and for matters incidental thereto or connected therewith

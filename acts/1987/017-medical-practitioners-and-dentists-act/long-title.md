@@ -1,0 +1,2 @@
+# Long title
+An Act to provide for the establishment of the Medical Council of Malawi, the registration and disciplining of medical practitioners and dentists, the licensing of private practice of medical practitioners and dentists, the regulation of training within Malawi of medical personnel and generally for the control and regulation of the medical profession and practice in Malawi and for matters incidental to or connected therewith

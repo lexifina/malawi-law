@@ -1,0 +1,2 @@
+# 12F. Investment of funds for the purpose of the Students Loan Scheme
+The Council may invest, on interest bearing accounts with commercial banks or other financial institutions in Malawi or in such other securities available in Malawi as the Minister may generally or specially approve, such sums out of the funds appropriated or otherwise received for the purposes of the Students Loan Scheme as are not immediately required for such purposes.

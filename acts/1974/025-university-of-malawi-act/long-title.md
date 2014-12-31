@@ -1,0 +1,2 @@
+# Long title
+An Act to provide for the establishment of the University of Malawi and for the conduct and management thereof; for the establishment and incorporation of the Council of the University of Malawi as a body corporate and as the governing body of the University; for the establishment of a Senate thereof; for the repeal of the University of Malawi (Provisional Council) Act, and for matters incidental to and connected with the foregoing

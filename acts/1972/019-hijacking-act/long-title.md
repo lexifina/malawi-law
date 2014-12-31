@@ -1,0 +1,2 @@
+# Long title
+An Act to provide for the prevention and punishment of unlawful acts against aircraft, motor vehicles, trains and vessels and, in relation to aircraft, to give effect to the Convention on Offences and certain other Acts Committed on board Aircraft, the Convention for the Suppression of Unlawful Seizure of Aircraft, and the Convention for the Suppression of unlawful Acts against the Safety of Civil Aviation; and for purposes connected therewith or incidental thereto

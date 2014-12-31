@@ -1,0 +1,7 @@
+# Preamble
+WHEREAS on the 11th day of April, 1955, and on the 26th day of January, 1960, respectively, the Executive Directors of the International Bank for Reconstruction and Development approved Articles of the following respective Agreements, that is to say—
+(a) an agreement (hereafter in this Act referred to as "the Finance Corporation Agreement"), which term shall be taken to include all subsequent amendments thereof, for the establishment and operation of an international body to be known as the International Finance Corporation (hereafter in this Act referred to as "the Corporation"); and
+(b) an agreement (hereafter in this Act referred to as "the Development Association Agreement"), which term shall be taken to include all subsequent amendments thereof, for the establishment and operation of an international body to be called the International Development Association (hereafter in this Act referred to as "the Association"):
+AND WHEREAS copies of the text of the articles of the Finance Corporation Agreement and the Development Association Agreement have been laid before the National Assembly:
+AND WHEREAS it is expedient that Malawi becomes a member of the Corporation and of the Association and that provision be made for acceptance by Malawi of the Finance Corporation Agreement and the Development Association Agreement and for carrying out the obligations of Malawi thereunder:
+NOW, THEREFORE, be it enacted by the Parliament of Malawi—

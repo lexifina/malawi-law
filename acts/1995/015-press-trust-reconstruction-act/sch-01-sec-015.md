@@ -1,0 +1,2 @@
+# 15. Notice
+Notices required to be given under the terms of this Trust shall be in writing and shall be sufficiently given if delivered to the addressee either personally or sent by Express Mail and a receipt obtained provided that in the case of the International Trustee notice shall be sufficiently given if it is delivered personally or by facsimile with acknowledgement by the addressee or by international courier with a receipt obtained.

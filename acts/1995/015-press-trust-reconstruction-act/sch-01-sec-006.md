@@ -1,0 +1,26 @@
+# 6. Trustees' appointment
+(a) the total number of Trustees appointed at any one time shall be seven individuals who shall comprise a Board of Trustees and if the number shall fall below seven the remaining Trustees cannot conduct any Trust business except that of appointing a new Trustee or Trustees (in accordance with the provisions set out below) until the number of Trustees is once again seven;
+(b) confirmation of the appointment of any Trustee shall be recorded in the Minutes of a meeting of the Board of Trustees;
+(c) an Initial Trustee shall hold office for the period of six years from the date of this Deed (to be called the "Initial Term");
+(d) an initial Trustee may designate by prior notice in writing to be delivered to each of the other Trustees a person called a Successor Trustee who shall succeed the Initial Trustee for the remainder of his Initial Term in the event of his death, retirement or disqualification as Trustee (under the provisions of sub-clause (k) of this clause) at any time during the Initial Term. The Successor Trustee's appointment shall forthwith on the occasion of any such event be notified by the Successor Trustee, and in the event of retirement with the Initial Trustee jointly, to each of the other Trustees who shall, upon receipt, be deemed to have confirmed such appointment. Upon such appointment any Successor Trustee shall have all the same powers as the Initial Trustee he replaced (including the power to appoint a Successor Trustee.) If in the event of death, retirement or disqualification of an Initial Trustee there shall be no Successor Trustee to take office then the remaining Trustees shall appoint by unanimous agreement an Ordinary Trustee to replace him to serve for the remainder of his Initial Term;
+(e) an International Trustee who shall be a person of good standing and repute who is not a citizen of Malawi shall within 10 days of the date of this Deed be appointed by agreement between the Initial Trustees;
+(f) the International Trustee shall hold office for six years from the date of this Deed;
+(g) there shall be appointed within 21 days of the date of this Deed by the unanimous agreement of the Initial Trustees and the International Trustee acting together four Ordinary Trustees—
+(i) two Ordinary Trustees to hold office for two years from the date of this Deed; and
+(ii) two Ordinary Trustees to hold office for four years from the date of this Deed;
+(h) (i) if the International Trustee or an Ordinary Trustee dies, retires or is otherwise disqualified from acting as a Trustee before the expiry of his term of office then the remaining Trustees shall appoint by unanimous agreement an Ordinary Trustee to replace him for the remainder of his term;
+(ii) at the expiry of any Trustee's term of office the remaining Trustees shall appoint by unanimous agreement an Ordinary Trustee to serve for a term of six years;
+(iii) all Trustees except the International Trustee shall be eligible for re-appointment once only for a period of six years;
+(i) in the event of either appointment to be made under sub-clauses (e) and (g) above not being made within the respective time limits specified therein or in the event of the remaining Trustees being unable to reach unanimous agreement on the appointment of a Trustee to ill any vacancy occurring within sixty days of such vacancy occurring, then any two Trustees may apply to Court and ask the Court to make the appropriate appointment;
+(j) in selecting the persons to be appointed as Trustees the Trustees shall take into account the person's standing in the community, technical abilities and other characteristics normally required of a Trustee;
+(k) no person may be appointed nor continue acting as a Trustee—
+(i) unless he has attained the age of 30 years; or
+(ii) if by reason of mental disorder, illness or injury he is incapable of managing and administering his own affairs; or
+(iii) if he is disqualified from acting as a trustee under the Laws of Malawi; or
+(iv) (except the International Trustee) unless he is a citizen and resident of Malawi; or
+(v) if he is a director of Press Corporation Limited or any subsidiary or associated company of Press Corporation Limited or if he is a director of a company of which the Trustees control more than 50 per cent of the voting rights;
+(l) (i) the Chairman of the Board of Trustees shall hold office for one year and shall be elected from amongst the eligible candidates by simple majority and shall have no casting vote;
+(ii) the first Chairman shall be elected from amongst the two Ordinary Trustees appointed in accordance with clause (g) (i) above and the other Ordinary Trustee appointed in accordance with clause (g) (i) above shall become the Second Chairman;
+(iii) the third and fourth Chairmen will be chosen in like manner from amongst the two Ordinary Trustees appointed in accordance with clause (g) (ii);
+(iv) the fifth and sixth Chairmen will be chosen in like manner from amongst the two initial Trustees;
+(v) in the seventh and subsequent years the Chairman will be elected annually by simple majority by a procedure to be determined by the Trustees provided no retiring Chairman shall be eligible for immediate re-election.

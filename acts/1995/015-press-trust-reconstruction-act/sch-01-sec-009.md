@@ -1,0 +1,3 @@
+# 9. Voting
+(a) Unless otherwise stated in this Deed powers of the Trustees shall be exercisable only by two-thirds majority decision of the Trustees present in person or by proxy at any duly constituted meeting;
+(b) if a Trustee (other than in his capacity as a Trustee) is a shareholder or director of any company the shares of which form part of the Trust Fund or the shares of which the Trustees are considering acquiring then he shall declare any such interest and shall not be able to vote on any issue relating to such company and he shall be treated (on such issue or issues only) as not being present at the meeting for the purpose of the voting requirements set out in sub-clause (a) above.

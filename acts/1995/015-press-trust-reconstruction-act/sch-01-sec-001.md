@@ -1,0 +1,2 @@
+# 1.
+Under the powers given to it by the Press Trust Reconstruction Act and all other powers the Government hereby declares that the Press Trust shall from the date of this Deed be read and construed for all purposes as if all the clauses contained in the Press Trust Deed dated 10th February, 1982, and registered at the office of the Registrar General on 5th March. 1982, had been revoked and the following Clauses of this Deed had replaced them.

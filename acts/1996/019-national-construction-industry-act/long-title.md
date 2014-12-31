@@ -1,0 +1,2 @@
+# Long title
+An Act to provide for the establishment of the National Construction Industry Council of Malawi, for the promotion and development of the construction industry in Malawi, for the registration of persons engaged in the construction industry, for the co-ordination of training of persons engaged in the construction industry and generally for matters incidental thereto or connected therewith

@@ -1,0 +1,2 @@
+# Long title
+An Act to enable the Minister to provide by regulation for the control of the distribution, disposal, purchase, and sale, and the wholesale and retail prices of any manufactured or unmanufactured commodity or of any animal or poultry specified by the Minister by order or of any class of any such commodity, animal, or poultry, for the control of imports into and exports from Malawi, and for other purposes incidental and supplementary to the foregoing

@@ -1,0 +1,2 @@
+# 41B. Allowable deductions — transport allowance
+There shall be allowed as a deduction an additional twenty-five per centum of the international transport costs incurred by the taxpayer for his exports, whether produced by manufacturing in bond or otherwise, but other than exports of products specified in the Schedule to the Export Incentives (Exclusion) Order, made under the Export Incentives Act.

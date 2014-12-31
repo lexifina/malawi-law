@@ -1,0 +1,2 @@
+# 7. Reply
+Within 42 days of receiving the appellant's grounds of appeal, the Commissioner shall lodge with the Special Arbitrator the appellant's grounds of appeal and the Commissioner's reply, which shall state which of the appellant's arguments in law and contentions of fact are admitted, and which are denied, and shall set out all such other facts and arguments as the Commissioner considers relevant and material to the determination of the appeal. A copy of the reply shall be sent by registered post to the appellant at his address for service.

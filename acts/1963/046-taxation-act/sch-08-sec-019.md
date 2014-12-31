@@ -1,0 +1,2 @@
+# 19. Reply
+Within 42 days of the service on the respondent of the grounds of appeal the respondent shall lodge with the High Court in quintuplicate a statement in writing to be headed "Reply" and the reply shall specify the grounds upon which the respondent will rely on the hearing of the appeal. Except by special leave of the High Court the respondent shall not be entitled to rely upon any ground not specified in such written statement.

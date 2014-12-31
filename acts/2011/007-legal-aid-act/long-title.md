@@ -1,0 +1,2 @@
+# Long title
+An Act to make provision for the granting of legal aid in civil and criminal matters to persons whose means are insufficient to enable them to engage private legal practitioners and to other categories of persons where the interests of justice so require; to provide for the establishment of a Legal Aid Bureau; to provide for the establishment of a Legal Aid Fund; to allow for limited eligibility of other persons, besides legal practitioners, to provide legal aid for the purposes of this Act and to provide for matters connected therewith or incidental thereto

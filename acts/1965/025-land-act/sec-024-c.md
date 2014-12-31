@@ -1,0 +1,6 @@
+# 24C. Restriction of sale of private land to persons who are not citizens of Malawi
+(1) Without prejudice to the requirements of section 24A or any other provision of this Act, no person shall sell, whether by private transaction or by tender, auction or other means, any private land to a person who is not a citizen of Malawi, unless—
+(a) the intention to sell the private land has been published in a newspaper in daily circulation in Malawi not less than twenty-one days before the date of sale, specifying the price, location and size of the private land, any developments thereon and any other particulars sufficient to identify the land;
+(b) following the publication referred to in paragraph (a), no person who is a citizen of Malawi has made an offer, or has been able, to purchase the private land at a price that is not lower than the published price; and
+(c) the purchaser, if not a citizen of Malawi, has purchased the private land at a price that is not lower than the published price.
+(2) Notwithstanding any provision to the contrary in any other written law, no title to private land shall pass under any sale made or purportedly made in contravention of subsection (1), but registration of title upon such sale shall be prima facie evidence of validity of title to the land.

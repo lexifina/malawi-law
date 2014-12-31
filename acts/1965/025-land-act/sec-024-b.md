@@ -1,0 +1,3 @@
+# 24B. Grants of private land to persons who are not citizens of Malawi
+Any grant of private land to any person who is not a citizen of Malawi, whether by way of sale, conveyance, assignment, lease, transfer or other transaction, shall not be for an estate greater than a lease of 50 years unless, for reasons fully explained in writing accompanying the application for the registration of the grant, a greater estate is required for the realization of investment:
+Provided that where, at the time of the transaction, the existing interest in the private land concerned is for an estate greater than 50 years, a grant of private land may be made extending up to the entire remaining estate.

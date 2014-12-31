@@ -1,0 +1,2 @@
+# Long title
+An Act to provide for the principles and procedures to be applied in, and to regulate, the public procurement of goods, works and services; to provide for the establishment of the office of Director of Public Procurement as the main authority responsible for the monitoring and oversight of public procurement activities, and, for the development of the related regulatory and legal framework and professional capacity of public procurement; and to make provision for matters connected therewith or incidental thereto

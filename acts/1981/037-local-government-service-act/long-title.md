@@ -1,0 +1,2 @@
+# Long title
+An Act to provide for the establishment, functions and powers of the Local Government Service Commission, for the unification of the local government services of all local authorities into a Local Government Service, to regulate the appointment and terms and conditions of service of persons joining the Service, and to make provision for matters connected therewith and incidental thereto

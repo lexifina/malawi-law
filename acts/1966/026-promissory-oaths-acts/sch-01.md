@@ -1,0 +1,19 @@
+# First Schedule (Section 2)
+Forms of oaths
+Form 1 - Oath of allegiance
+I, ..........................................................., do swear that I will be faithful and bear true allegiance to the Republic of Malawi, and that I will preserve, protect and defend the Constitution of Malawi as by law established. So help me God.
+Form 2 - Oath of member of a Presidential Council or Presidential Commission
+I, ........................................................, having been appointed a member of a *Presidential Council / Presidential Commission, do swear that I will well and truly serve the Republic of Malawi in that office, that I will at all times when so required to the best of my judgment, give my counsel and advice to the *Presidential Council / Presidential Commission, for the good management of the public affairs of Malawi, and that I will not directly or indirectly reveal such matters as shall be referred to me, come to my knowledge or committed to my secrecy by virtue of my holding that office. So help me God.
+(* Delete whichever is inapplicable).
+Form 3 - Oath of a cabinet minister
+I, .............................................................. being chosen and appointed as a Member of the Cabinet of Malawi, swear that I will, to the best of my judgment, at all times when thereto required freely give any counsel or advice to the President for the time being for the good management of the public affairs of Malawi, that I will well and truly serve the Republic of Malawi in the office of a Member of the Cabinet and that, except with the authority of the President, I will not directly or indirectly reveal the business or proceedings of the Cabinet or the nature or contents of any document communicated to me as a Member of the Cabinet, and that I will serve truly and faithfully as a Minister. So help me God.
+Form 4 - Oath of Minister or Parliamentary Secretary
+I, ........................................................., having been appointed a *Minister/Parliamentary Secretary, do swear that I will well and truly serve the Republic of Malawi in that office. So help me God.
+Form 5 - Judicial oath
+I, .........................................................., swear that I will well and truly serve the Republic of Malawi in the office of................................................................., and will do right and justice to all manner of people in accordance with the laws and usages of Malawi, without fear, favour, affection or ill-will. So help me God.
+Form 6 - Oath of Secretary to the Cabinet
+I, ........................................................, being called upon to exercise the functions of Secretary to the Cabinet of Malawi, swear that, except with the authority of the President, I will not directly or indirectly reveal the business or proceedings of the Cabinet, or the nature or contents of any document communicated to me as Secretary to the Cabinet, or any matter coming to my knowledge in my capacity as Secretary to the Cabinet, and that I will well and truly perform the functions of that office. So help me God.
+Form 7 - Oath of Clerk to the Cabinet
+I, ........................................................, being called upon to exercise the functions of Clerk to the Cabinet of Malawi, swear that except with the authority of the President, I will not directly or indirectly reveal the business or proceedings of the Cabinet or the nature or contents of any document communicated to me as Clerk to the Cabinet, or any matter coming to my knowledge in my capacity as Clerk to the Cabinet, and that I will well and truly perform the functions of that office. So help me God.
+Form 8 - Oath for due execution of office (general)
+I, ........................................................., having been appointed to the office of, do swear that I will well and truly serve the Republic of Malawi in that office. So help me God.

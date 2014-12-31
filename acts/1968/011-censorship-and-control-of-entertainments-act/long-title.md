@@ -1,0 +1,2 @@
+# Long title
+An Act to regulate and control the making and the exhibition of cinematograph pictures, the importation, production, dissemination of undesirable publications, pictures, statues and records, the performance or presentation of stage plays and public entertainments, the operation of theatres and like places for the performance or presentation of stage plays and public entertainments in the interest of safety, and to provide for matters incidental thereto or connected therewith

@@ -1,0 +1,2 @@
+# Long title
+An Act to accord paramount status to the investment policies and procedures contained in the Statement of Investment Policies and the Investors Guide issued by the Government and revised from time to time; to establish the Malawi Investment Promotion Agency and to provide for its powers, duties and general authority; and to provide for matters connected with or incidental to the foregoing

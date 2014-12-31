@@ -1,0 +1,2 @@
+# Long title
+An Act to provide for the registration of sterilizing plants and certain remedies; to provide for the establishment of committees for fertilizers, farm feeds and remedies; to regulate and restrict the sale of fertilizers, farm feeds and certain remedies, and substances of animal origin intended for the manufacture of fertilizers or farm feeds and to provide for matters incidental to the foregoing

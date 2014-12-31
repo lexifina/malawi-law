@@ -1,0 +1,3 @@
+# 8F. Other staff of the Institute
+(1) The Council may appoint such other officers of the Institute, subordinate to the Director, as the Council considers to be necessary for the proper discharge of the functions of the Institute and who shall be officers in the public service and appointed on such terms and conditions of service as the Council shall determine.
+(2) The Council may, by directions in writing, delegate to the Director the appointment of officers of the Institute of such junior ranks as the Council shall specify in such directions, and the Director shall report to the Council, at its regular meetings or as the Council may request, every appointment made pursuant to this subsection.

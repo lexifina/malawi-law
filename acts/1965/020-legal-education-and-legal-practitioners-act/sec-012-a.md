@@ -1,0 +1,2 @@
+# 12A. Reciprocal recognition to practise the profession of law
+Notwithstanding the other provisions of this Part, recognition to practise the profession of law in Malawi may be granted to any person on the basis of, and in accordance with, any bilateral or multilateral agreement entered into in writing between Malawi and any other country or any group of countries providing for the reciprocal recognition of persons admitted to practise the profession of law in one country to be admitted to practise in the other country or in any country in such group of countries.

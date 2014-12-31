@@ -1,0 +1,2 @@
+# Long title
+An act to provide for matters renting to the profession of engineering in Malawi and to the qualification, registration, and control of the members thereof; to establish the Board of Engineers, a body corporate, as the qualifying, registering and disciplinary authority of such profession; to amend the Professional Qualifications Act and the Consultants and Contractors Act; to repeal the Registered Engineers Act; and to provide for matters connected therewith and incidental thereto

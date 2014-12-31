@@ -1,0 +1,21 @@
+# Schedule (Section 42)
+Certification trade marks
+1. (1) An application for the registration of a mark under section 42 must be made to the Registrar in writing in the prescribed manner by the person proposed to be registered as the proprietor thereof.
+(2) An applicant for the registration of a mark under the said section 42 shall transmit to the Registrar draft regulations for governing the use thereof at such time before the decision of the Registrar on the application as he may require in order to enable him to consider the draft.
+(3) Subject to this Act, the Registrar may refuse the application or may accept it and approve the regulations either without modification and unconditionally or subject to any conditions or limitations or to any amendments or modifications of the application or of the regulations, which he thinks requisite.
+(4) Section 22 (5) to (8) inclusive shall have effect in relation to an application under section 42 as they have effect in relation to an application under section 22 (1).
+(5) In dealing with an application under section 42, the Registrar, or the Tribunal in the event of an appeal from a decision of the Registrar, shall have regard to the like considerations, so far as relevant, as if the application were an application under section 22 and to any other considerations relevant to applications under section 42, including the desirability of securing that a certification trade mark shall comprise some indication that it is such a trade mark, and including also the following matters, that is to say—
+(a) whether the applicant is competent to certify the goods in respect of which the mark is to be registered;
+(b) whether the draft regulations are satisfactory; and
+(c) whether in all the circumstances the registration applied for would be to the public advantage.
+2. When an application has been accepted, the applicant shall, as soon as may be after such acceptance, advertise the application as accepted in the prescribed manner, and section 23 (2) to (10) inclusive shall have effect in relation to the registration of the mark as if the application had been an application under section 22.
+3. (1) The regulations deposited in respect of a certification trade mark may, on the application of the registered proprietor, be altered by the Registrar.
+(2) The Registrar may direct that an application for an alteration under this paragraph shall be advertised in any case where it appears to him that it is expedient so to do, and where an application has been so advertised, if within the prescribed time from the date of the advertisement any person gives notice to the Registrar of opposition to the application, the Registrar shall not decide the matter without giving the parties an opportunity of being heard.
+4. (1) On the application in the prescribed manner of any person aggrieved or of his own motion, the Registrar (subject to section 44) may make such order as he thinks fit for expunging or varying any entry in the register relating to a certification trade mark or for varying the deposited regulations on the ground—
+(a) that the proprietor is no longer competent, in the case of any of the goods in respect of which the trade mark is registered, to certify those goods;
+(b) that the proprietor has failed to observe a provision of the deposited regulations to be observed on his part;
+(c) that it is no longer to the public advantage that the trade mark should be registered; or
+(d) that it is requisite for the public advantage that, if the trade mark remains registered, the regulations should be varied.
+(2) An appeal shall lie from any decision of the Registrar under this paragraph.
+5. Notwithstanding anything in section 47 the Registrar shall not have any jurisdiction to award costs to or against any party on an appeal to him against a refusal of the proprietor of a certification trade mark to certify goods or to authorize the use of the trade mark.
+6. The following provisions of this Act shall not have effect in relation to a certification trade mark, that is to say, sections 9, 11, 14, 22 and 23 (except as expressly applied by this Schedule), section 27 (4) to (8) inclusive, sections 31 to 34 inclusive, section 74 and any provisions the operation of which is limited by the terms thereof to registration in Part B of the register.

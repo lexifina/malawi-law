@@ -1,0 +1,2 @@
+# Long title
+An Act to encourage competition in the economy by prohibiting anti-competitive trade practices; to establish the Competition and Fair Trading Commission; to regulate and monitor monopolies and concentrations of economic power; to protect consumer welfare; to strengthen the efficiency of production and distribution of goods and services; to secure the best possible conditions for the freedom of trade; to facilitate the expansion of the base of entrepreneurship and to provide for matters incidental thereto or connected therewith

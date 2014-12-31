@@ -1,0 +1,2 @@
+# 64A. Waiver of condition or limitation
+The requirement of notice for the repayment of any sum on investment deposit as provided by section 62 (1) (c), and the condition limiting withdrawals from any savings deposit account to not more than K100 in any one day as provided by section 64, may be waived by any building society in any particular case where it is satisfied that it is necessary so to do in order to relieve personal hardship or for any other humanitarian purpose.

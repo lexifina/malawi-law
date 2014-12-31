@@ -1,0 +1,2 @@
+# Long title
+An Act to provide for matters relating to the professions of architecture and quantity surveying in Malawi and to the qualifications, registration and control of the members thereof; to establish the Board of Architects and Quantity Surveyors, a body corporate, as the qualifying, registering and disciplinary authority of such professions; and to provide for matters connected therewith and incidental thereto

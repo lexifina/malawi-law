@@ -1,0 +1,2 @@
+# 40A. Proof of citizenship in relation to land transactions
+Where, in relation to any land transaction, a person who is party to such transaction is required, whether as a matter of law, procedure or practice, to disclose his citizenship to the Minister and claims to be a citizen of Malawi, he shall furnish to the Minister evidence of proof of his Malawi citizenship in accordance with the Malawi Citizenship Act or other applicable law in Malawi.

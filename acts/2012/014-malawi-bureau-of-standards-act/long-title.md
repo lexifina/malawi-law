@@ -1,0 +1,2 @@
+# Long title
+An Act to establish the Malawi Bureau of Standards and the Malawi Standards Board; to vest the management and control of the Malawi Bureau of Standards in the Malawi Standards Board; to promote metrology, standardization and quality assurance of commodities and of the manufacture, production, processing or treatment thereof; and further to provide for matters incidental to, or connected with, the foregoing

@@ -1,0 +1,22 @@
+# 2. Improvement and prohibition notices
+(1) If an inspector is of the opinion that a person—
+(a) is contravening any of the provisions of this Act or regulations made thereunder; or
+(b) has contravened one or more of those provisions in circumstances that make it likely that the contravention will continue or be repeated, he may serve on him a notice (in this Schedule referred to as "an improvement notice") stating that he is of that opinion, specifying the provision or provisions in respect of which he is of that opinion, giving particulars of the reasons why he is of that opinion and requiring that person to remedy the occasioning within such period within which an appeal against the notice can be brought under paragraph (8) below as may be specified in the notice.
+(2) This clause applies to any activities which are being or are about to be carried on by or under the control of any person, being activities to or in relation to which this Act or the regulations made thereunder apply or will, if the activities are so carried on, apply.
+(3) If as regards any activity to which this clause applies an inspector is of the opinion that, as carried on or about to be carried on by or under the control of the person in question the activity involves or, as the case may be will involve a risk or serious personal injury, the inspector may serve on that person a notice (in this part referred to as "a prohibition notice").
+(4) A prohibition notice shall—
+(a) state the opinion of the inspector;
+(b) specify the matters which, in his opinion, give or as the case may be, will give rise to the said risk;
+(c) where in his opinion any of those matters involve or, as the case may be, will involve a contravention of any provision of this Act or the regulations made thereunder, state that he is of that opinion, specify the provision or provisions in respect of which he is of that opinion and give particulars of the reasons why he is of that opinion; and
+(d) direct that the activities to which the notice relates shall not be carried on by or under the control of the person on whom the notice is served unless the matters specified in the notice in pursuance of subparagraph (b) of this clause and any associated contravention of provisions so specified in pursuance of subparagraph (c) have been remedied.
+(5) A direction given under paragraph (3) (d) of this clause shall take immediate effect if the inspector is of the opinion, and states it, that the risk of safety, health or environment as related to the commodify, is or, as the case may be, will be imminent, and shall have effect to the end of a period specified in the notice in any other case.
+(6) A notice may contain directions as to the measures to be taken to remedy any contravention or matter which the notice relates and any such directions—
+(a) may be framed to any extent by reference to any standard approved by the Board; and
+(b) may be framed so as to give the person on whom the notice is served a choice regarding ways of remedying the contravention or matter.
+(7) Where an improvement notice of prohibiting notice which is to take immediate effect has been served—
+(a) the notice may be withdrawn by an inspector at any time before the end of the period specified therein in pursuance of paragraph (5), if the risk to safety, health or environment has been remedied; or
+(b) the period so specified may be extended by an inspector at any time when an appeal against the notice is not pending.
+(8) A person on whom a notice is served may, within fourteen days from the date of its service, appeal to the Minister and on such appeal the Minister may either cancel or affirm the notice and, in affirmation the Board, may do so either in the notice's original form or with such modification as the Minister may, in the circumstances deem fit.
+(9) Where an appeal under this clause is brought against a notice within the period allowed under paragraph (8) then—
+(a) in the case of an improvement notice, the lodging of the appeal shall have the effect of suspending the operation of the notice until the appeal is finally disposed of or, if the appeal is withdrawn, until the withdrawal of the appeal; or
+(b) in the case of a prohibition notice, the lodging of the appeal shall have the like effect if, but only if, on the application of the appellant, the Board so directs; and then only from the giving of the direction.

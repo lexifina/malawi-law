@@ -1,0 +1,2 @@
+# Long title
+An Act to provide for the establishment of the Pharmacy, Medicines and Poisons Board, the registration and disciplining of pharmacists, pharmacy technologists and pharmacy assistants, the training within Malawi of pharmacists, pharmacy technologists and pharmacy assistants, the licensing of traders in medicines and poisons and generally for the control and regulation of the profession of pharmacy in Malawi and for matters incidental to or connected therewith

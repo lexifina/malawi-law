@@ -1,0 +1,2 @@
+# 5. Compliance
+The directors and employees shall strictly comply with this Code of Conduct. Deviation from the standards of this Code shall be deemed to be misconduct and shall be dealt with as misconduct, and the director or employee shall be disciplined in accordance with the provisions of the Act. Any investigation into a suspected or possible contravention of this Code shall be kept confidential.

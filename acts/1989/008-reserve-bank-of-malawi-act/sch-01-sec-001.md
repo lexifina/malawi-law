@@ -1,0 +1,2 @@
+# 1. Principal standards of conduct
+The directors and employees of the Bank shall be honest, objective, independent and impartial in the execution of their responsibilities, and shall subscribe to the highest standards of professional ethics, diligence, good faith and integrity. They shall avoid any action, or inaction, which in any way may impair the Bank's capacity to carry out its duties, or compromise its public standing and reputation.

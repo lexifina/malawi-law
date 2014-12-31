@@ -1,0 +1,2 @@
+# 2. Conflict of interest
+In the performance of their duties, the directors and the employees shall avoid any situation that may give rise to a conflict of interest. No discrepancies shall be allowed to exist between a director or an employee official responsibilities and any kind of personal or external interests which could jeopardize his impartiality and integrity in performing his responsibilities. The directors and employees shall not accept any gifts or favors that may have the appearance of influencing the performance of any of their functions or duties.

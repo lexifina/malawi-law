@@ -1,0 +1,2 @@
+# Long title
+An Act to make provision with respect to carriage by air and to give effect to the Warsaw Convention, the Hague Protocol and the Convention supplementary to the Warsaw Convention for the unification of certain rules relating to international carriage by air performed by a person other than the contracting carrier, for the repeal of the Carriage by Air Act and for matters incidental to and connected with the foregoing

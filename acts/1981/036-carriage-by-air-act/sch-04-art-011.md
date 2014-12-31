@@ -1,0 +1,3 @@
+# Article 11
+(1) The air waybill, if any, is prima facie evidence of the conclusion of the contract, of the receipt of the cargo and of the conditions of carriage.
+(2) Any statements in an air waybill relating to the weight dimensions and packing of cargo, or relating to the number of packages, are prima facie evidence of the facts stated; any such statements relating to the quantity, volume and condition of the cargo do not constitute evidence against the carrier except so far as they both have been and, are stated in the air waybills to have been, checked by him in the presence of the consignor or relate to the apparent condition of the cargo.

@@ -1,0 +1,5 @@
+# Article XXV
+1. This Protocol shall apply to all territories for the foreign relations of which a State Party to this Protocol is responsible, with the exception of territories in respect of which a declaration has been made in accordance with paragraph 22 of this Article.
+2. Any State may, at the time of deposit of its instrument of ratification or adherence, declare that its acceptance of this Protocol does not apply to any one or more of the territories for the foreign relations of which such State is responsible.
+3. Any State may subsequently, by notification to the Government of the People's Republic of Poland extend the application of this Protocol to any or all of the territories regarding which it has made a declaration in accordance with paragraph 2 of this Article. The notification shall take effect on the ninetieth day after its receipt by that Government.
+4. Any State Party to this Protocol may denounce it, in accordance with the provisions of Article XXIV, paragraph 1, separately for any or all of the territories for the foreign relations of which such State is responsible.

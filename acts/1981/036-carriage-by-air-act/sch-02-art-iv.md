@@ -1,0 +1,9 @@
+# Article IV
+In Article 4 of the Convention—
+(a) paragraph 1, 2 and 3 shall be deleted and replaced by the following—
+"1. In respect of the carriage of registered baggage, a baggage check shall be delivered, which, unless combined with or incorporated in a passenger ticket which complies with the provisions of Article 3, paragraph 1, shall contain—
+(a) an indication of the places of departure and destination;
+(b) if the places of departure and destination are within the territory of a single High Contracting Party, one or more agreed stopping places being within the territory of another State, an indication of at least one such stopping place;
+(c) a notice to die consignor to the effect that if to carriage involves an ultimate destination or stop in a country other than the country of departure, the Warsaw Convention may be applicable and that the Convention governs and in most cases limits the liability of carriers in respect of loss of or damage to baggage."
+(b) paragraph 4 shall be deleted and replaced by the following—
+"2. The baggage check shall constitute prima facie evidence of the registration of the baggage and of the conditions of the contract of carriage. The absence, irregularity or loss of the baggage check does not affect the existence of the validity of the contracts carriage which shall nonetheless, be subject to the rules of this Convention. Nevertheless, if the carrier takes charge of the baggage without a baggage check having been delivered or if the baggage check (unless combined with or incorporated in the passenger ticket which complies with the provisions of Article 3, paragraph 1 (c) does not include the notice required by paragraph 1 (c) of this Article, he shall not be entitled to avail himself of the provisions of Article 22, paragraph 2."

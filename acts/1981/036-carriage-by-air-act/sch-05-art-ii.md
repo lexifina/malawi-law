@@ -1,0 +1,2 @@
+# Article II
+If an actual carrier performs the whole or part of carriage, which according to the agreement referred to in Article I, paragraph (b), is governed by the Convention, both the contracting carrier and the actual carrier shall, except as otherwise provided in this Schedule, be subject to the provisions the Convention, the former for the whole of the carriage contemplated in the agreement, the later solely for the carriage which he performs.

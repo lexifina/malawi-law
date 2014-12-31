@@ -1,0 +1,2 @@
+# Article XXVI
+No reservation may be made to this Protocol except that a State may at any time declare by a notification addressed to the Government of the People's Republic of Poland that the Convention as amended by the Protocol shall not apply to the carriage of persons, cargo and baggage for its military authorities on aircraft, registered in that State, the whole capacity of which has been reserved by or on behalf of such authorities.

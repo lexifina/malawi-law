@@ -1,0 +1,2 @@
+# Long title
+An Act to Provide for the establishment of the Board of Veterinary Surgeons; the registration and disciplining of veterinary surgeons and para-veterinary surgeons; the licensing of private practice of veterinary surgery and generally for the control and regulation of the practice of veterinary surgery and veterinary medicine in Malawi and for matters incidental to or connected therewith

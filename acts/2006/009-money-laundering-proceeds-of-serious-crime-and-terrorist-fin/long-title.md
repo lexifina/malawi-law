@@ -1,0 +1,2 @@
+# Long title
+An Act to enable the unlawful proceeds of all serious crime and terrorist financing to be identified, traced, frozen, seized and eventually confiscated; to establish a Financial Intelligence Unit for the better prevention, investigation and prosecution of money laundering, terrorist financing and other financial and serious crimes; to require financial institutions to take prudential measures to help combat money laundering and terrorist financing; and to provide for matters connected with or incidental to the foregoing

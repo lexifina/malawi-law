@@ -1,0 +1,2 @@
+# 14. Application for securities
+Any person who desires to lend to the Minister any money on the security of securities under this Schedule may apply to the appropriate Registrar in the prescribed form, and that Registrar may, on payment of the price of the securities and subject to the provisions of this Schedule, register the name of that person in the register kept by him as the holder of the securities accordingly.

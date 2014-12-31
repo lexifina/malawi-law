@@ -1,0 +1,2 @@
+# 7. Security converted for lenders
+All money borrowed and all securities issued under this Schedule and an authorizing Act shall, so far as concerns the lender or holder, be deemed to have been lawfully borrowed, issued or converted within the powers conferred by this Schedule and that authorizing Act, and no such lender or holder shall be concerned to inquire whether or to what extent authority has been given or occasion has arisen for the exercise of any such powers.

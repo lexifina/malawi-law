@@ -1,0 +1,4 @@
+# 37. Agreements relating to loans raised outside Malawi
+(1) The Minister, acting on the advice of the Cabinet, may enter into any agreement with the Government or a Government agency of a country other than Malawi which he considers would facilitate the raising of a loan on reasonable terms in that country by the Government of Malawi.
+(2) Without restricting the generality of subsection (1) any such agreement may provide for the giving of consideration to obtain a guarantee of the loan, and for the ultimate protection of the guarantor.
+(3) A copy of any agreement entered into by the Minister under this section shall be laid before the National Assembly within fourteen days after the date of the execution of the agreement if the Assembly is then in session, and if the National Assembly is not in session, at the commencement of the next ensuing session.

@@ -1,0 +1,2 @@
+# 39. Loans agents for raising loans outside Malawi
+If any loan authorized to be raised, or any securities authorized to be issued, under this Schedule is to be raised or issued outside Malawi, the Minister may by warrant under his hand, appoint any two or more persons as joint loan agents for raising the loan or issuing the securities and may also in like manner confer upon them all such powers as he thinks necessary in order to carry into effect the purposes of this Schedule and any authorizing Act, and notice of such appointment shall be published in the Gazette.

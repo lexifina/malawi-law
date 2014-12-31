@@ -1,0 +1,2 @@
+# 21. Acquisition of securities by operation of law
+When the right to any securities under this Schedule is acquired by any person on the death or bankruptcy of the registered holder, or under a writ of execution, or in any manner other than by way of a transfer under paragraph 20 of this Schedule, the Registrar, on application by or on behalf of the person entitled, and on being satisfied that he is legally entitled to be registered as the holder of the securities, shall enter his name in the register as the holder of the securities accordingly.

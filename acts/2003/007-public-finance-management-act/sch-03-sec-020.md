@@ -1,0 +1,5 @@
+# 20. Transfer of securities
+(1) The registered holder of any securities under this Schedule may, by memorandum of transfer, transfer to any other person the whole of the securities or any part thereof, being an amount of Kl0,000 or a multiple of Kl,000, or such other amount as the Registrar may in any particular case agree to.
+(2) On application to the Registrar, either by the registered holder or by the transferee, and on production to the Registrar of a duly executed memorandum of transfer of securities and any outstanding certificate of title to those securities, the Registrar shall enter in the register the name of the transferee as the registered holder of the securities to which the memorandum of transfer relates.
+(3) Every such entry shall operate as a transfer of the securities to which it relates and shall vest those securities in the transferee.
+(4) No transfer of securities shall be made under this section while any certificate of title is outstanding in respect of the securities, unless the amount of the securities proposed to be transferred is not more than the amount standing on the register and unaffected by the outstanding certificate.

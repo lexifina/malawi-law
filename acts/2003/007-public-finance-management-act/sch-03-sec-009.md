@@ -1,0 +1,2 @@
+# 9. Saving of existing claims
+Nothing in this Schedule and nothing done under this Schedule, except by agreement, shall take away, abridge, or prejudicially affect any right or interest, by way of priority or otherwise, of any person in or against the Consolidated Fund, or the public revenues of Malawi, or any of them, or any remedy which any person would have had or might have exercised in respect of any such right or interest if this Act had not been passed.

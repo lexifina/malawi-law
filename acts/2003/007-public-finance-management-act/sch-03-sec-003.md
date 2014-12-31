@@ -1,0 +1,2 @@
+# 3. Receipt and expenditure of loan money
+All money borrowed under the authority of an authorizing Act shall be received into the Consolidated Fund or into such other fund or account as the authorizing Act empowers or directs and may be expended from that fund or account only in accordance with an Appropriation Act or as statutory expenditure for which provision is made in this Schedule or the authorizing Act.

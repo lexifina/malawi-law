@@ -1,0 +1,4 @@
+# 34. High Court may prohibit dealings with securities
+(1) The High Court, on the application of an interested person made either ex parte or on notice to any other person as the Court may direct, may make an order prohibiting, for the time and subject to the conditions specified in the order, any dealings with any securities specified in the order, and may discharge any such order, with or without costs, and generally act in the premises in such manner as in the opinion of the Court the justice of the case requires.
+(2) The Registrar, without being made a party to the proceedings shall, on being served with any such order, obey it, and make an entry of the order in the register.
+(3) No liability shall attach to the Government or to the Registrar for any entry made or anything done by the Registrar pursuant to an order made under this section.

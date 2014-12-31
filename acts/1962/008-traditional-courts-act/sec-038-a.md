@@ -1,0 +1,2 @@
+# 38A. Effect of non-attendance of member
+Where a Traditional Court, or a Traditional Appeal Court, consists of more than one member and, because of death, illness or some other reason one, but not more than one, member is unable to be present continuously throughout a case, it shall be lawful for the case to be continued as if all the members were present and any judgment given by the remaining members shall be of the same validity as if it had been given by the Court consisting of its full number of members.

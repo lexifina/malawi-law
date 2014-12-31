@@ -1,0 +1,2 @@
+# Long title
+An Act to declare and define certain Powers, Privileges and Immunities of the National Assembly and of the Members of such Assembly, to secure Freedom of Speech in the National Assembly, to regulate Admittance to the Precincts of the National Assembly, to give Protection to the Persons employed in the Publication of the Reports and other Papers of the National Assembly and for purposes incidental to or connected with the matters aforesaid

@@ -1,0 +1,4 @@
+# Article 37
+1. This Convention shall be ratified. The instruments of ratification shall be deposited in the archives of the Ministry for Foreign Affairs of Poland, which will notify the deposit to the Government of each of the High Contracting Parties.
+2. As soon as this Convention shall have been ratified by five of the High Contracting Parties it shall come into force as between them on the ninetieth day after the deposit of the fifth ratification. Thereafter it shall come into force between the High Contracting Parties who shall have ratified and the High Contracting Party who deposits his instrument of ratification, on the ninetieth day after the deposit.
+3. It shall be the duty of the Government of the Republic of Poland to notify to the Government of each of the High Contracting Parties the date on which this Convention comes into force as well as the date of the deposit of each ratification.

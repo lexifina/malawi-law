@@ -1,0 +1,2 @@
+# Article XVIII
+The Convention as amended by this Protocol shall apply to international carriage as defined in Article 1 of the Convention, provided that the places of departure and destination referred to in that Article are situated either in the territories of two Parties to this Protocol or within the territory of a single Party to this Protocol with an agreed stopping place within the territory of another State.

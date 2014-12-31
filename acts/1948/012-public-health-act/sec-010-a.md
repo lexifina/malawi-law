@@ -1,0 +1,4 @@
+# 10A. Board of Governors of assisted hospitals
+(1) Where, in the opinion of the Minister, it is desirable that a Board of Governors should be set up to manage an assisted hospital or a group of assisted hospitals, he shall cause proposals for that purpose to be placed before the proprietor of that hospital or group of hospitals.
+(2) Where, in the opinion of the proprietor of any assisted hospital or group of assisted hospitals, it is desirable that a Board of Governors be set up to manage the hospital or group of hospitals, the proprietor shall submit proposals for that purpose to the Minister.
+(3) The Minister may, by order published in the Gazette establish a Board of Governors for the hospital or group of hospitals to which such proposals relate in accordance with any agreement which may be reached between him and the proprietor.

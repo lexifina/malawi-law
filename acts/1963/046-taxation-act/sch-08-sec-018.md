@@ -1,0 +1,2 @@
+# 18. Service of notice and grounds of appeal
+Upon receipt of a notice of appeal lodged under rule 16 and upon receipt of grounds of appeal lodged under rule 17 the High Court shall cause a copy of the notice or the grounds, as the case may be, to be served on the respondent at his address for service. Delivery at the address for service shall be sufficient service and personal service shall not be necessary.

@@ -1,0 +1,2 @@
+# 70E. No gain or loss on certain contributions to capital
+No capital gain or loss shall be recognized upon the contribution by one or more persons of assets to the capital of a company where, upon such contribution, the contributing person or persons own at least eighty per cent of the equity interest in the company; and in such case, the basis of the contributed assets in the hands of the company shall be the adjusted basis in the hands of the person or persons immediately prior to the contribution.

@@ -1,0 +1,2 @@
+# 15. Appeals to Traditional Appeal Court
+Where a taxpayer wishes to appeal from a decision of an administrative officer under section 100 the provisions of this Part shall apply with necessary modification to such appeal as though for references to the Commissioner there were references to the administrative officer concerned, and for references to the Special Arbitrator there were references to the Traditional Appeal Court exercising jurisdiction in the District concerned.

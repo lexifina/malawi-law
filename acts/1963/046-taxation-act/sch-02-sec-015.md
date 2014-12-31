@@ -1,0 +1,3 @@
+# 15. When expenditure incurred before mining operations, etc.
+(1) Any mining expenditure incurred after the 1st of November, 1969, for the purpose of mining operations before such operations commence shall be treated as incurred on the day on which such mining operations commence.
+(2) Where a person incurs expenditure to which this Part applies on searching for or on discovering and testing or winning access to deposits of minerals and without having carried on mining operations he sells any assets representing such expenditure, then, if the purchaser carries on mining operations in relation to those deposits such purchaser shall for the purposes of such operations be deemed to have incurred mining expenditure equal to the price paid by him for such assets.

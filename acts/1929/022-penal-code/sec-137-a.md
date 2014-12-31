@@ -1,0 +1,2 @@
+# 137A. Indecent practices between females
+Any female person who, whether in public or private, commits any act of gross indecency with another female person, or procures another female person to commit any act of gross indecency with her, or attempts to procure the commission of any such act by any female person with herself or with another female person, whether in public or private, shall be guilty of an offence and shall be liable to imprisonment for five years.

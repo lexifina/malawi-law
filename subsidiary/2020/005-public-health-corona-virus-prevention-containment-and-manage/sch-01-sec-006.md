@@ -1,0 +1,2 @@
+# 6. Water supply, purification, desalination, sewerage, waste management and remediation activities
+Public and private organizations, their staff and service providers essential to the security of supply of bulk and potable water and sanitation must continue to operate and provide vital water and sanitation services. This includes municipalities and those involved in the supply of materials, chemicals and related equipment.

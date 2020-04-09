@@ -1,0 +1,2 @@
+# 8. Wholesale and retail trade; repair of motor vehicles and motorcycles
+Retail, wholesale, supermarkets / home kiosks for food and essential products. Essential hygiene products include: toilet paper, cleaners, sanitizers and disinfectants, personal hygiene products, and essential supplies for those taking care of the sick and elderly and in order for people to remain healthy. All services related to the repair of motor vehicles and motorcycles to continue in as far as are providing support to the fight of COVID-19.

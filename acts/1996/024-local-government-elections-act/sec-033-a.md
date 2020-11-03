@@ -1,0 +1,2 @@
+# 33A. Publication of names of candidates for election as councillor
+After receiving nominations of candidates for election as councillor under this Part, the Commission shall, within twenty-one days after receiving the nominations, cause to be published in the Gazette and on the radio and in at least two newspapers in general circulation in Malawi the names of all candidates who have been validly nominated for election as a councillor in alphabetical order of surnames.

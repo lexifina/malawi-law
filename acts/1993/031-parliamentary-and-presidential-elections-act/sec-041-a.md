@@ -1,0 +1,2 @@
+# 41A. Publication of names of candidates for election as member of Parliament
+After receiving nominations of candidates for election as member of Parliament under this Part, the Commission shall, within fourteen days after receiving the nominations, cause to be published in the Gazette and on the radio and in at least two newspapers in general circulation in Malawi the names of all candidates who have been validly nominated for election as member of Parliament in alphabetical order of surnames.

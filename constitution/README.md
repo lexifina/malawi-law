@@ -1,6 +1,6 @@
 # Republic of Malawi (Constitution) Act
 
-Constitution · 2 versions, from 2017-12-31 (latest in force: 2020-11-03) · <https://malawilii.org/akn/mw/act/1994/20>
+Constitution · 3 versions, from 2017-12-31 (latest in force: 2023-02-10) · <https://malawilii.org/akn/mw/act/1994/20>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -72,7 +72,7 @@ Constitution · 2 versions, from 2017-12-31 (latest in force: 2020-11-03) · <ht
 | Section 60 | [sec-060.md](sec-060.md) | 0 |  |
 | Section 61 | [sec-061.md](sec-061.md) | 0 |  |
 | Section 62 | [sec-062.md](sec-062.md) | 0 |  |
-| Section 63 | [sec-063.md](sec-063.md) | 0 |  |
+| Section 63 | [sec-063.md](sec-063.md) | 1 | 2023-02-10 |
 | Section 64 | [sec-064.md](sec-064.md) | 0 |  |
 | Section 65 | [sec-065.md](sec-065.md) | 0 |  |
 | Section 66 | [sec-066.md](sec-066.md) | 0 |  |
@@ -84,12 +84,12 @@ Constitution · 2 versions, from 2017-12-31 (latest in force: 2020-11-03) · <ht
 | Section 72 | [sec-072.md](sec-072.md) | 0 |  |
 | Section 73 | [sec-073.md](sec-073.md) | 0 |  |
 | Section 74 | [sec-074.md](sec-074.md) | 0 |  |
-| Section 75 | [sec-075.md](sec-075.md) | 1 | 2020-11-03 |
-| Section 76 | [sec-076.md](sec-076.md) | 0 |  |
+| Section 75 | [sec-075.md](sec-075.md) | 2 | 2023-02-10 |
+| Section 76 | [sec-076.md](sec-076.md) | 1 | 2023-02-10 |
 | Section 77 | [sec-077.md](sec-077.md) | 1 | 2020-11-03 |
 | Section 78 | [sec-078.md](sec-078.md) | 0 |  |
 | Section 79 | [sec-079.md](sec-079.md) | 0 |  |
-| Section 80 | [sec-080.md](sec-080.md) | 1 | 2020-11-03 |
+| Section 80 | [sec-080.md](sec-080.md) | 2 | 2023-02-10 |
 | Section 81 | [sec-081.md](sec-081.md) | 1 | 2020-11-03 |
 | Section 82 | [sec-082.md](sec-082.md) | 0 |  |
 | Section 83 | [sec-083.md](sec-083.md) | 0 |  |
@@ -228,3 +228,5 @@ Constitution · 2 versions, from 2017-12-31 (latest in force: 2020-11-03) · <ht
 | Section 215 | [sec-215.md](sec-215.md) | 0 |  |
 
 Amendment notes of the consolidated text (MalawiLII editorial remarks): [notes.json](notes.json).
+
+Constitution (Amendment) Act, 2023 (Act No. 4 of 2023), in force 2023-02-10 (published in the Malawi Gazette Supplement of 10 February 2023): sections 63, 75, 76 and 80, from the Gazette supplement <https://mec.org.mw/wp-content/uploads/2023/03/Constitutional-Amendment-Act-No.-36-2022.pdf> (sha256 `7bcaddcf72972a2a7f31e23aa57ba33e1922f21ce30278e3072a8f3d4b7025e5`).

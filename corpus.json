@@ -1,0 +1,21 @@
+{
+ "corpus": "mw/national/acts",
+ "path": "malawi/national/acts",
+ "acts": 36,
+ "future_branch": "future",
+ "publisher": "MalawiLII",
+ "name": "Malawi",
+ "code": "MW",
+ "language": "en",
+ "coverage": "36 acts, 42 dated versions from 2014-12-31 to 2025-09-05",
+ "history": "in-force",
+ "history_from": "2014-12-31",
+ "record_to": "2026-10-29",
+ "checked_on": "2026-10-29",
+ "record_note": "Publisher: MalawiLII.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
+  "cites": "([Ss]ection|s\\.|§) ?{n}([^0-9a-zA-Z]|$)"
+ }
+}

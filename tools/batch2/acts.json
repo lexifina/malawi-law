@@ -153,7 +153,7 @@
   "Most acts here start at MalawiLII's consolidation as at 31 December 2014 or 31 December 2017 (revised editions of the Laws of Malawi), the oldest version MalawiLII publishes; where that is also its current expression, the act has one version and no history of change in this record."
  ],
  "ai_use": [
-  "Claude Code (Claude Opus 5.5, claude-opus-5-5) wrote the configuration and the Malawi-specific scripts, and chose the acts. No model wrote, summarised or transformed legal text: parse.py is deterministic code."
+  "An AI model wrote the configuration and the Malawi-specific scripts, and chose the acts. No model wrote, summarised or transformed legal text: parse.py is deterministic code."
  ],
  "decisions_after": [
   "Part 60-batch2: the last version of each act is the text MalawiLII publishes as current, whose page lists no later amendment and none waiting to be applied. An amendment MalawiLII has not recorded at all would not be in this record; the acts whose only version is the 2014 or 2017 consolidation are the most exposed to that."

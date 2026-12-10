@@ -226,3 +226,5 @@ Constitution · 2 versions, from 2017-12-31 (latest in force: 2020-11-03) · <ht
 | Section 213 | [sec-213.md](sec-213.md) | 0 |  |
 | Section 214 | [sec-214.md](sec-214.md) | 0 |  |
 | Section 215 | [sec-215.md](sec-215.md) | 0 |  |
+
+Amendment notes of the consolidated text (MalawiLII editorial remarks): [notes.json](notes.json).
